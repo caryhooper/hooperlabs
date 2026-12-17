@@ -35,15 +35,7 @@ MyCycle keeps all data on your device. Nothing is sent anywhere.
 		<li>Effective Date: 2026-12-17</li>
 	</ul>
 </p>
-<script>
-  (function () {
-    var u = "hooper", k = "labsllc", d = "gmail.com", e = u + k +"@" + d;
-    var a = document.createElement("a");
-    a.href = "mailto:" + e;
-    a.textContent = e;
-    document.getElementById("contact-email").appendChild(a);
-  })();
-</script>
+   <script src="/js/contact-email.js" defer></script>
     </main>
 </body>
 
