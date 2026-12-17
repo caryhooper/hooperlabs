@@ -1,17 +1,15 @@
-<html>
-
-<?php include '../header.php';?>
+<?php $pageTitle = 'Kerberoasting'; $pageDescription = 'A deep dive into Kerberoasting attacks against Active Directory, including SPN enumeration and offline cracking.'; include '../header.php';?>
 
 <body>
 
 <?php include '../navbar.php';?>
 
-<div class="body-content">
+<main class="body-content">
     <h2>
         Kerberoasting (Under Construction)
     </h2>
     <div class="center">
-        <img class="headerpic" src="https://placekitten.com/g/50/50" alt="Hack the Planet" height="50px" width="50px" align="middle" align="left">
+        <img class="headerpic" src="https://placekitten.com/g/50/50" alt="Hack the Planet" height="50px" width="50px" align="middle">
     </div>
     <p class="date">2019-10-23</p>
     <h3>The Kerberos Protocol</h3>
@@ -108,7 +106,7 @@
 
         
 
-    </div>
+    </main>
 
 
 </body>

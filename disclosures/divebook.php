@@ -1,12 +1,10 @@
-<html>
-
-<?php include '../header.php';?>
+<?php $pageTitle = 'Multiple Vulnerabilities in DiveBook'; $pageDescription = 'SQL injection, XSS, and authorization bypass vulnerabilities in the DiveBook WordPress plugin.'; include '../header.php';?>
 
 <body>
 
 <?php include '../navbar.php';?>
 
-<div class="body-content">
+<main class="body-content">
     <h2>
         Multiple Vulnerabilities in DiveBook WordPress Plugin (v.1.1.4)
     </h2>
@@ -92,7 +90,7 @@
             <li>Firefox v68.9.0esr</li>
             <li>WordPress 5.4.2</li>
         </ul>
-    </div>
+    </main>
      <?php include 'policy.php';?>
 </body>
 

@@ -1,12 +1,10 @@
-<html>
-
-<?php include 'header.php';?>
+<?php $pageTitle = 'Error'; include 'header.php';?>
 
 <body>
 
 <?php include 'navbar.php';?>
 
-    <div class="body-content">
+    <main class="body-content">
         <h3>
             ERROR!
         </h3>
@@ -19,7 +17,7 @@
         ?>
         </p>
         <br>
-    </div>
+    </main>
 </body>
 <?php include 'footer.php';?>
 

@@ -1,12 +1,10 @@
-<html>
-
-<?php include 'header.php';?>
+<?php $pageTitle = 'Cheat Sheets'; $pageDescription = 'Penetration testing cheat sheets covering network analysis, web exploitation, and server administration.'; include 'header.php';?>
 
 <body>
 
 <?php include 'navbar.php';?>
 
-    <div class="body-content">
+    <main class="body-content">
 <?php 
     include 'lib/Parsedown.php';  //https://raw.githubusercontent.com/erusev/parsedown/master/Parsedown.php
     include 'lib/ParsedownExtra.php'; //https://raw.githubusercontent.com/erusev/parsedown-extra/master/ParsedownExtra.php
@@ -94,7 +92,7 @@ else {
 }
 ?>
 
-    </div>
+    </main>
 </body>
 
 <?php include 'footer.php';?>

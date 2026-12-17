@@ -1,12 +1,10 @@
-<html>
-
-<?php include 'header.php';?>
+<?php $pageTitle = 'Links'; $pageDescription = 'Curated links for future learning in information security and penetration testing.'; include 'header.php';?>
 
 <body>
 
 <?php include 'navbar.php';?>
 
-    <div class="body-content">
+    <main class="body-content">
         <h3>
             Links for Future Learning
         </h3>
@@ -35,7 +33,7 @@
             </ul>
         </p>
         <br />
-    </div>
+    </main>
 </body>
 <?php include 'footer.php';?>
 

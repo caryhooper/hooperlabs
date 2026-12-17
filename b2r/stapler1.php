@@ -1,12 +1,10 @@
-<html>
-
-<?php include '../header.php';?>
+<?php $pageTitle = 'Stapler 1 Walkthrough'; $pageDescription = 'Walkthrough of the Stapler 1 VulnHub machine.'; include '../header.php';?>
 
 <body>
 
 <?php include '../navbar.php';?>
 
-    <div class="body-content">
+    <main class="body-content">
         <h2>
             Stapler 1  
         </h2>
@@ -357,7 +355,7 @@ b6b545dc11b7a270f4bad23432190c75162c4a2b
         </p>
 
 
-    </div>
+    </main>
 
 
 </body>

@@ -20,6 +20,8 @@ h1 {
 
 img {
     display: block;
+    max-width: 100%;
+    height: auto;
 }
 
 .title_pic{
@@ -46,8 +48,8 @@ img {
 /*    background: #666;*/
 	background-image: linear-gradient(to right, #2b215e, #8b2841);
     left: 200px;
+    right: 0;
     top: 12px;
-    width: 100%;
 }
 
 .title_text {
@@ -84,13 +86,14 @@ h2 {
   text-align: center;
 } 
 
-h3 h4 h5 h6{
+h3, h4, h5, h6{
   font-family: "Verdana", sans-serif;
   font-size: 18px;
 } 
 
 .body-content {
-    margin: 5px;
+    max-width: 800px;
+    margin: 5px auto;
     line-height: 1.5;
 }
 
